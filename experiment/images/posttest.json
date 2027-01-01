@@ -1,0 +1,112 @@
+[
+  {
+    "question": "A 25 kVAR bank is connected to a load of 25 kW and 18.75 kVAR inductive. The net reactive power is:",
+    "options": [
+      "43.75 kVAR inductive",
+      "6.25 kVAR inductive",
+      "6.25 kVAR capacitive",
+      "18.75 kVAR capacitive"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Qnet = 18.75 − 25 = −6.25 kVAR, which is capacitive."
+  },
+  {
+    "question": "The capacitance per branch of a 25 kVAR, 400 V, 50 Hz star bank is about:",
+    "options": [
+      "165.8 µF",
+      "497.4 µF",
+      "36.1 µF",
+      "1492 µF"
+    ],
+    "correctAnswer": 1,
+    "explanation": "C = Q/(ωV²) using the line voltage gives 497.4 µF per star branch."
+  },
+  {
+    "question": "For the same kVAR and line voltage, the delta capacitance per branch compared with star is:",
+    "options": [
+      "One third",
+      "Three times",
+      "The same",
+      "1/√3 times"
+    ],
+    "correctAnswer": 0,
+    "explanation": "CΔ = CY/3 because each delta capacitor sees √3 times the voltage."
+  },
+  {
+    "question": "With the 25 kVAR bank at normal load, the source current changes from about 45.1 A to:",
+    "options": [
+      "25.0 A",
+      "31.3 A",
+      "45.1 A",
+      "37.2 A"
+    ],
+    "correctAnswer": 3,
+    "explanation": "S = √(25² + 6.25²) = 25.77 kVA, giving 37.2 A."
+  },
+  {
+    "question": "The fixed 25 kVAR bank stays connected when the load falls to 10 kW / 7.5 kVAR. What happens?",
+    "options": [
+      "Power factor becomes unity",
+      "The source current is higher than without the bank",
+      "The active power becomes zero",
+      "The load becomes capacitive by itself"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Over-compensation of 17.5 kVAR raises the current from 18.0 A to 29.1 A."
+  },
+  {
+    "question": "In the ideal balanced case, a 25 kVAR delta bank draws a branch current of about:",
+    "options": [
+      "36.1 A",
+      "62.5 A",
+      "20.8 A",
+      "12.0 A"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Branch current = Q/(3 × 400) = 20.8 A."
+  },
+  {
+    "question": "The oscillation frequency of the switching transient is mainly set by:",
+    "options": [
+      "Source inductance and bank capacitance",
+      "Load active power only",
+      "Supply frequency only",
+      "Contactor delay only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "f0 ≈ 1/(2π√(LC)), about 319 Hz for this system."
+  },
+  {
+    "question": "Which change in the source mainly increases damping of the transient?",
+    "options": [
+      "Lower resistance",
+      "Higher supply frequency",
+      "Zero resistance",
+      "Higher resistance"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The damping factor α = R/(2L) rises with resistance."
+  },
+  {
+    "question": "Which bank has no path to neutral or earth from its star point?",
+    "options": [
+      "C1 star-grounded",
+      "C2 star-neutral",
+      "C3 star-floating",
+      "A star bank with an earthed neutral"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The floating star point Nf is isolated."
+  },
+  {
+    "question": "The close command is at 0.100 s and the mechanical delay is 20 ms. A transient peak should be searched for:",
+    "options": [
+      "Before 0.100 s",
+      "From about 0.120 s onwards",
+      "Only at 0.300 s",
+      "Only after 0.800 s"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Contacts close at about 0.120 s; 0.300 s is only a settling check."
+  }
+]
