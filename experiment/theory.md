@@ -7,22 +7,16 @@ Three-phase capacitor switching transients are high-frequency, high-magnitude os
 Inductive loads such as motors and transformers draw reactive power in addition to active power. Supplying it from a distant source increases line current. A shunt capacitor bank supplies it locally, which reduces current and losses and supports the bus voltage [1], [2].
 
 In this system the line loss in the 0.1 Ω source resistance (3I²R) falls from about 610 W to 415 W at normal load, a reduction of about 32 % (calculated).
-
-![Three-phase source](images/three-phase-supply.svg)
+                                                              ![Three-phase source](images/three-phase-supply.svg)
 
 ## 2. Three-phase power
 
 For a balanced system with RMS quantities:
 
-<p align="center">P = √3 · V<sub>LL</sub> · I<sub>L</sub> · cos φ</p>
+<p align="center">P = √3 · V<sub>LL</sub> · I<sub>L</sub> · cos φ</p>          <p align="center">Q = √3 · V<sub>LL</sub> · I<sub>L</sub> · sin φ</p>
 
-<p align="center">Q = √3 · V<sub>LL</sub> · I<sub>L</sub> · sin φ</p>
-
-<p align="center">S = √(P<sup>2</sup> + Q<sup>2</sup>)</p>
-
-<p align="center">PF = P / S</p>
-
-<p align="center">I<sub>L</sub> = S / (√3 · V<sub>LL</sub>)</p>
+<p align="center">S = √(P<sup>2</sup> + Q<sup>2</sup>)</p>                     <p align="center">PF = P / S</p>
+                                                      <p align="center">I<sub>L</sub> = S / (√3 · V<sub>LL</sub>)</p>
 
 Inductive Q is taken as positive (lagging) and capacitive Q as negative (leading).
 
@@ -30,15 +24,11 @@ Inductive Q is taken as positive (lagging) and capacitive Q as negative (leading
 
 With a bank of rating Q<sub>C</sub>:
 
-<p align="center">Q<sub>net</sub> = Q<sub>L</sub> − Q<sub>C</sub></p>
-
-<p align="center">S = √(P<sup>2</sup> + Q<sub>net</sub><sup>2</sup>)</p>
+<p align="center">Q<sub>net</sub> = Q<sub>L</sub> − Q<sub>C</sub></p>       <p align="center">S = √(P<sup>2</sup> + Q<sub>net</sub><sup>2</sup>)</p>
 
 P does not change. The source current falls only if |Q<sub>net</sub>| is smaller than the original Q<sub>L</sub>.
 
-![Power triangle](images/power-triangles.svg)
-
-![Phasor diagram](images/phasor-diagram.svg)
+  ![Power triangle](images/power-triangles.svg)            ![Phasor diagram](images/phasor-diagram.svg)
 
 The bank also raises the bus voltage slightly. An estimate is ΔV/V ≈ Q<sub>C</sub>/S<sub>sc</sub>, where S<sub>sc</sub> ≈ V<sub>LL</sub>²/X<sub>s</sub> ≈ 1019 kVA is the short-circuit power from the source reactance. For 25 kVAR this is about 2.5 %.
 
@@ -53,15 +43,9 @@ With ω = 2πf:
 | Branch current | 36.1 A | 20.8 A |
 | Line current | 36.1 A | 36.1 A |
 
-![Bank connections](images/bank-comparison-2x2.svg)
-
-![Star-grounded bank](images/star-grounded.svg)
-
-![Star-neutral bank](images/star-neutral.svg)
-
-![Star-floating bank](images/star-floating.svg)
-
-![Delta-connected bank](images/delta-connected.svg)
+![Bank connections](images/bank-comparison-2x2.svg)    ![Star-grounded bank](images/star-grounded.svg)
+![Star-neutral bank](images/star-neutral.svg)           ![Star-floating bank](images/star-floating.svg)
+                         ![Delta-connected bank](images/delta-connected.svg)
 
 In an ideal balanced system with all poles closing together, the phase voltages sum to zero, so C1, C2 and C3 behave the same and C4 gives the same line quantities. Differences appear with unbalance, pole-by-pole closing, a faulty unit or unequal residual charge.
 
@@ -108,9 +92,7 @@ An uncharged capacitor behaves almost like a short circuit at the instant of clo
 
 Here C<sub>Y</sub> is the star-equivalent capacitance per phase (C<sub>Y</sub> = 3C<sub>Δ</sub>).
 
-![Basic capacitor circuit](images/basic-capacitor.svg)
-
-![Equivalent RLC circuit](images/equivalent-rlc-transient.svg)
+ ![Basic capacitor circuit](images/basic-capacitor.svg)                ![Equivalent RLC circuit](images/equivalent-rlc-transient.svg)
 
 ![Calculated switching transient](images/switching-transient-concept.svg)
 
