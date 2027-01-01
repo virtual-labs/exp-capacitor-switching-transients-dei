@@ -1,39 +1,112 @@
-{
-  "version": 2.0,
-  "questions": [
-    {
-      "question": "This is a Sample Question 1?",
-      "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
-      },
-      "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
-      },
-      "correctAnswer": "a",
-      "difficulty": "beginner"
-    },
-    {
-      "question": "This is a Sample Question 2?",
-      "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
-      },
-      "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
-      },
-      "correctAnswer": "c",
-      "difficulty": "beginner"
-    }
-  ]
-}
+[
+  {
+    "question": "What is the main purpose of a shunt capacitor bank in a power system?",
+    "options": [
+      "To increase the active power of the load",
+      "To supply reactive power locally",
+      "To change the supply frequency",
+      "To limit short-circuit current"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A shunt bank supplies reactive power near an inductive load, reducing what the source must deliver."
+  },
+  {
+    "question": "In a purely capacitive AC circuit, the current:",
+    "options": [
+      "Lags the voltage by 90°",
+      "Is in phase with the voltage",
+      "Leads the voltage by 90°",
+      "Leads the voltage by 180°"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Since i = C dv/dt, the current leads the voltage by 90°."
+  },
+  {
+    "question": "Power factor is defined as:",
+    "options": [
+      "P / S",
+      "Q / S",
+      "S / P",
+      "P / Q"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Power factor is the ratio of active power to apparent power."
+  },
+  {
+    "question": "The unit of reactive power is:",
+    "options": [
+      "kW",
+      "kWh",
+      "kVA",
+      "kVAR"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Reactive power is measured in volt-ampere reactive (VAR or kVAR)."
+  },
+  {
+    "question": "A balanced star connection has a line-to-line voltage of 400 V. The phase voltage is about:",
+    "options": [
+      "400 V",
+      "231 V",
+      "693 V",
+      "133 V"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Phase voltage is 400/√3 = 230.9 V."
+  },
+  {
+    "question": "In a balanced delta connection, the line current equals:",
+    "options": [
+      "The branch current",
+      "The branch current divided by √3",
+      "√3 times the branch current",
+      "3 times the branch current"
+    ],
+    "correctAnswer": 2,
+    "explanation": "For balanced delta, line current magnitude is √3 times branch current."
+  },
+  {
+    "question": "An inductive load has a power factor that is:",
+    "options": [
+      "Lagging",
+      "Leading",
+      "Always unity",
+      "Always zero"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Current lags voltage in an inductive load."
+  },
+  {
+    "question": "Which equation gives the current through a capacitor?",
+    "options": [
+      "v = L di/dt",
+      "v = iR",
+      "i = C dv/dt",
+      "i = v/L"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Capacitor current is proportional to the rate of change of its voltage."
+  },
+  {
+    "question": "For P = 25 kW and Q = 18.75 kVAR, the apparent power is:",
+    "options": [
+      "43.75 kVA",
+      "6.25 kVA",
+      "25 kVA",
+      "31.25 kVA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "S = √(25² + 18.75²) = 31.25 kVA."
+  },
+  {
+    "question": "At the instant of closing, an uncharged capacitor behaves almost like:",
+    "options": [
+      "An open circuit",
+      "A short circuit",
+      "A constant current source",
+      "A pure resistance of high value"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Its voltage cannot change instantly, so it starts at 0 V and draws a large current."
+  }
+]
