@@ -1,6 +1,6 @@
-# Theory: Three-Phase Capacitor Switching Transients
+# Three-Phase Capacitor Switching Transients
 
-A shunt capacitor bank is connected in parallel with an R–L load at the supply bus. It supplies leading reactive power locally, reducing the reactive component of source current. Closing the bank also connects capacitors whose initial voltages may differ from the instantaneous bus voltages; source resistance and inductance limit and shape the resulting charging transient.
+Three-phase capacitor switching transients are high-frequency, high-magnitude oscillations of voltage and current that occur when a capacitor bank is energized, often producing inrush currents, overvoltages, and power-quality disturbances. These transients arise because capacitor voltage cannot change instantaneously, causing the system to momentarily behave like a short circuit at the instant of switching.
 
 ## 1. Why reactive power is compensated
 
@@ -8,7 +8,7 @@ Inductive loads such as motors and transformers draw reactive power in addition 
 
 In this system the line loss in the 0.1 Ω source resistance (3I²R) falls from about 610 W to 415 W at normal load, a reduction of about 32 % (calculated).
 
-<p align="center"><img src="images/three-phase-supply.svg" alt="Three-phase source" width="640" style="max-width:100%;height:auto;"></p>
+![Three-phase source](images/three-phase-supply.svg)
 
 ## 2. Three-phase power
 
@@ -36,9 +36,9 @@ With a bank of rating Q<sub>C</sub>:
 
 P does not change. The source current falls only if |Q<sub>net</sub>| is smaller than the original Q<sub>L</sub>.
 
-<p align="center"><img src="images/power-triangles.svg" alt="Power triangle" width="640" style="max-width:100%;height:auto;"></p>
+![Power triangle](images/power-triangles.svg)
 
-<p align="center"><img src="images/phasor-diagram.svg" alt="Phasor diagram" width="640" style="max-width:100%;height:auto;"></p>
+![Phasor diagram](images/phasor-diagram.svg)
 
 The bank also raises the bus voltage slightly. An estimate is ΔV/V ≈ Q<sub>C</sub>/S<sub>sc</sub>, where S<sub>sc</sub> ≈ V<sub>LL</sub>²/X<sub>s</sub> ≈ 1019 kVA is the short-circuit power from the source reactance. For 25 kVAR this is about 2.5 %.
 
@@ -53,17 +53,17 @@ With ω = 2πf:
 | Branch current | 36.1 A | 20.8 A |
 | Line current | 36.1 A | 36.1 A |
 
-<p align="center"><img src="images/bank-comparison-2x2.svg" alt="Bank connections" width="640" style="max-width:100%;height:auto;"></p>
+![Bank connections](images/bank-comparison-2x2.svg)
 
-<p align="center"><img src="images/star-grounded.svg" alt="Star-grounded bank" width="520" style="max-width:100%;height:auto;"></p>
+![Star-grounded bank](images/star-grounded.svg)
 
-<p align="center"><img src="images/star-neutral.svg" alt="Star-neutral bank" width="520" style="max-width:100%;height:auto;"></p>
+![Star-neutral bank](images/star-neutral.svg)
 
-<p align="center"><img src="images/star-floating.svg" alt="Star-floating bank" width="520" style="max-width:100%;height:auto;"></p>
+![Star-floating bank](images/star-floating.svg)
 
-<p align="center"><img src="images/delta-connected.svg" alt="Delta-connected bank" width="520" style="max-width:100%;height:auto;"></p>
+![Delta-connected bank](images/delta-connected.svg)
 
-In an ideal balanced system with all poles closing together, the phase voltages sum to zero, so C1, C2 and C3 behave the same and C4 gives the same line quantities. Differences appear with unbalance, pole-by-pole closing, a faulty unit or unequal residual charge:
+In an ideal balanced system with all poles closing together, the phase voltages sum to zero, so C1, C2 and C3 behave the same and C4 gives the same line quantities. Differences appear with unbalance, pole-by-pole closing, a faulty unit or unequal residual charge.
 
 To observe these differences in the simulator, set a small pole-closing difference (for example 2 ms). With 0 ms and balanced phases, neutral current and star-point shift stay zero.
 
@@ -81,7 +81,7 @@ To observe these differences in the simulator, set a small pole-closing differen
 
 At light load the fixed bank makes the current **higher** than without it. Banks switched in steps by a power factor controller avoid this [2], [5].
 
-<p align="center"><img src="images/load-step-concept.svg" alt="Load-step response" width="640" style="max-width:100%;height:auto;"></p>
+![Load-step response](images/load-step-concept.svg)
 
 ## 6. Effect of capacitor-bank rating (25 kW / 18.75 kVAR load, calculated)
 
@@ -108,11 +108,11 @@ An uncharged capacitor behaves almost like a short circuit at the instant of clo
 
 Here C<sub>Y</sub> is the star-equivalent capacitance per phase (C<sub>Y</sub> = 3C<sub>Δ</sub>).
 
-<p align="center"><img src="images/basic-capacitor.svg" alt="Basic capacitor circuit" width="520" style="max-width:100%;height:auto;"></p>
+![Basic capacitor circuit](images/basic-capacitor.svg)
 
-<p align="center"><img src="images/equivalent-rlc-transient.svg" alt="Equivalent RLC circuit" width="520" style="max-width:100%;height:auto;"></p>
+![Equivalent RLC circuit](images/equivalent-rlc-transient.svg)
 
-<p align="center"><img src="images/switching-transient-concept.svg" alt="Calculated switching transient" width="640" style="max-width:100%;height:auto;"></p>
+![Calculated switching transient](images/switching-transient-concept.svg)
 
 ### Comparison with published values
 
