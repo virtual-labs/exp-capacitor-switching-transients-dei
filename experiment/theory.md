@@ -143,5 +143,3 @@ This corresponds to about 319 Hz, between the 5th and 7th harmonics. The experim
 ## 10. Assumptions and limits
 
 Balanced sinusoidal supply and ideal capacitors are assumed. Source-impedance voltage drop and voltage rise are ignored in the reference values, so simulator readings may differ slightly.
-
-
