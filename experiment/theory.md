@@ -2,8 +2,6 @@
 
 A shunt capacitor bank is connected in parallel with an R–L load at the supply bus. It supplies leading reactive power locally, reducing the reactive component of source current. Closing the bank also connects capacitors whose initial voltages may differ from the instantaneous bus voltages; source resistance and inductance limit and shape the resulting charging transient.
 
-Numbers in square brackets refer to [references.md](references.md).
-
 ## 1. Why reactive power is compensated
 
 Inductive loads such as motors and transformers draw reactive power in addition to active power. Supplying it from a distant source increases line current. A shunt capacitor bank supplies it locally, which reduces current and losses and supports the bus voltage [1], [2].
