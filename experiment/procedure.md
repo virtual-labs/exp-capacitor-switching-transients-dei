@@ -1,15 +1,9 @@
-# Experimental Procedure
-
-This is a virtual experiment. Use the simulator's implemented controls and measurements only. Record actual readings; do not copy analytical references as results or treat conceptual images as simulator output. If a control or signal is absent, record “not available.”
-
-## Settings
-
+THREE PHASE CAPACITOR SWITCHING TRANSIENTS 
 Use the following nominal values when supported: 400 V RMS line-to-line, 50 Hz, R–Y–B; source neutral grounded; source impedance 0.1 Ω and 0.5 mH per phase; normal load 25 kW / 18.75 kVAR inductive; capacitor bank 25 kVAR; initial bank open and capacitor voltage specified as 0 V.
 
-## Run sequence
+HOW TO PERFORM :- RUN SEQUENCE 
 
 Repeat the following steps separately for C1 star-grounded, C2 star-neutral, C3 star-floating, and C4 delta. Reset between runs and keep settings consistent.
-
 1. Inspect the circuit and note which settings, signals, and timing controls are actually available.
 2. Set the normal load, select one bank, and leave its contactor open. Record baseline voltage, source current, load current, reactive power, and numerical power factor if available.
 3. Start the run. Issue the close command at 0.100 s. The specified 20 ms delay implies nominal contact closure at 0.120 s; distinguish the command from verified physical closure.
@@ -36,6 +30,3 @@ Repeat the following steps separately for C1 star-grounded, C2 star-neutral, C3 
 
 Include units and measurement references in every entry. Label each value as measured or calculated. For C2/C3, record neutral-related quantities only if the model provides them.
 
-## Analysis
-
-Compare measured results with the ideal references in [aim.md](aim.md) and [theory.md](theory.md). Explain differences using actual settings and model limitations. Do not report transient peaks, settling time, or topology effects without supporting model data.
