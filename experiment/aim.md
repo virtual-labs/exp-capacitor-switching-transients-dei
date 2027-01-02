@@ -1,1 +1,1 @@
-### To investigate the steady-state and transient behaviour of three-phase shunt capacitor banks switched in parallel with an R–L load, and to compare star-grounded, star-neutral, star-floating, and delta connections using electrical quantities obtained from the model.
+Study of Capacitor Switching Transients 
