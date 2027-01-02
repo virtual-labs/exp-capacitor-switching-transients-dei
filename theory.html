@@ -1,0 +1,612 @@
+<!DOCTYPE html><html lang="en"><head>
+      <!--Google Tag Manager-->
+      <script class="gtm">
+        var dataLayer = [{
+        'labName': 'Virtual Lab',
+        'discipline': 'Test',
+        'college': 'DLBG',
+        'phase': 'Testing',
+        'expName': 'EXPERIMENT NAME',
+        'expShortName': 'capacitor-switching-transients'
+        }];
+    
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&amp;l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-5NMQ9NQ');
+      </script>
+      <!--End Google Tag Manager-->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="" name="description">
+    <meta content="" name="author">
+    
+    	<meta name="experiment-short-name" content="capacitor-switching-transients">
+    	<meta name="developer-institute" content="DLBG">
+    	<meta name="learning-unit" content="EXPERIMENT NAME">
+    	<meta name="task-name" content="Theory">
+    
+    <!-- For iPhone -->
+    <meta name="msapplication-TileColor" content="#4076e0">
+    <!-- Chrome, Firefox OS and Opera -->
+    <meta name="theme-color" content="#4076e0">
+    <!-- Windows Phone -->
+    <meta name="msapplication-navbutton-color" content="#4076e0">
+    <title>Virtual Labs</title>
+    <link rel="shortcut icon" href="./assets/images/favicon.ico">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/4.0.0/github-markdown.min.css" integrity="sha512-Oy18vBnbSJkXTndr2n6lDMO5NN31UljR8e/ICzVPrGpSud4Gkckb8yUpqhKuUNoE+o9gAb4O/rAxxw1ojyUVzg==" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&amp;family=Raleway&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/fonts/font-awesome-4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="./assets/css/github-markdown.min.css">
+    <link rel="stylesheet" href="./assets/css/vlabs-style.css">
+    <link rel="stylesheet" href="./assets/css/toast.css">
+    <link rel="stylesheet" href="./assets/katex_assets/katex.min.css">
+    
+    <script src="./assets/js/jquery-3.4.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js" integrity="sha384-q2kxQ16AaE6UbzuKqyBE9/u/KzioAlnx2maXQHiDX9d4/zp8Ok3f+M7DPm+Ib6IU" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/js/bootstrap.min.js" integrity="sha384-pQQkAEnwaBkjpqZ8RU1fF1AKtTcHJwFl3pblpTlHXybJjHpMYo79HY3hIi4NKxyj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <style>
+      h1 {
+      font-size: 1.8rem;
+      }
+      h2 {
+      font-size: 1.4rem;
+      }
+      h3 {
+      font-size: 1.2rem;
+      }
+
+      h2, h3 {
+      font-weight: 800;
+      }
+    </style>
+    
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"></head>
+  <body class="p-0 container-fluid vlabs-page d-flex flex-column justify-content-between">
+      <!--Google Tag Manager (noscript)-->
+      <noscript class="gtm">
+        <iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-5NMQ9NQ" style="display:none;visibility:hidden" width="0">
+        </iframe>
+      </noscript>
+      <!--End Google Tag Manager (noscript)-->
+  
+      <header class="vlabs-header sticky-top bg-white">
+        <nav class="p-0 navbar navbar-light d-flex align-items-stretch">
+          
+          <button class="navbar-toggler px-4" type="button" onclick="toggle()">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+      
+          <div class="d-flex justify-content-center">        
+            <a href="https://vlab.co.in" class="navbar-brand">
+              <img src="./assets/images/vlabs-color-small-moe.jpg" alt="vlabs logo" class="vlabs-logo">
+            </a>
+          </div>
+          
+          <div id="headerNavbar" class="d-none border-top flex-grow-1 d-lg-flex align-items-center justify-content-end">
+            <div class="svc-rating-display">
+                <rating-display spreadsheetid="1x12nhpp0QvnsA6x-O1sV4IA9SAbfVsq_wiexWkutOmU" sheetname="Experiment-Database" columnname="Experiment Short Name" columnvalue="capacitor-switching-transients" imagesdirectory="/plugins/svc-rating/images/">
+                </rating-display>
+            </div>      <div class="svc-rating-submit">
+                <rating-submit title="Rate" this="" experiment="">
+                </rating-submit>
+            </div>      <bug-report id="bug-report" title="[BUG REPORT] EXPERIMENT NAME" page-type="text" context-info="{&quot;organisation&quot;:&quot;Virtual Labs&quot;,&quot;developer_institute&quot;:&quot;DLBG&quot;,&quot;expname&quot;:&quot;EXPERIMENT NAME&quot;,&quot;labname&quot;:&quot;Virtual Lab&quot;,&quot;phase&quot;:&quot;Testing&quot;}" checkbox-json="{&quot;text&quot;:[&quot;Insufficient Content&quot;],&quot;video&quot;:[&quot;Insufficient Content&quot;],&quot;assesment&quot;:[&quot;Incorrect Options&quot;,&quot;Incorrect Answer&quot;,&quot;Incorrect Question&quot;],&quot;assessment&quot;:[&quot;Incorrect Options&quot;,&quot;Incorrect Answer&quot;,&quot;Incorrect Question&quot;],&quot;simulation&quot;:[&quot;Simulation Not Working&quot;,&quot;Incorrect Results/Observations&quot;,&quot;Insufficient/Incorrect Instructions&quot;],&quot;DEFAULT&quot;:[&quot;Page Not Loading&quot;,&quot;Content Not Visible&quot;,&quot;Incorrect Content&quot;]}" button_style="border: none; color: #fff; background-color: #288ec8; text-align: center; font-size: 1.05rem; border-radius: 1em;padding: 0.6em 1.2em; margin: 0 10px" position="override" custom_button_class="v-button"></bug-report>
+          </div>
+        </nav>
+      </header>
+      <div class="container-fluid flex-fill d-flex flex-column vlabs-page-main">
+        <div class="row d-flex justify-content-between">
+          <div class="flex-column">
+          <div class="row py-4 px-4 breadcrumbs">
+          	<div class="title is-4 tools">Tools</div>
+          	<span class="mx-2">
+          		<i aria-hidden="true" class="fa fa-angle-right"></i>
+          	</span>
+          	<a href="performance-report.html" class="my-2 mx-3" target="_blank">
+          		<button class="v-button">Performance Tool</button>
+          	</a>
+          	<a href="validator-report.html" class="my-2 mx-3" target="_blank">
+          		<button class="v-button">Validation Tool</button>
+          	</a>
+          </div>
+          </div>
+        </div>
+        <div class="row flex-grow-1 d-flex flex-nowrap flex-column flex-lg-row">
+          <div class="modal fade popupmenu" id="popupMenu" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+              <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                  <div class="modal-content">
+                      <div class="modal-header">
+                          <h5 class="modal-title" id="exampleModalLabel">
+                              <a href="https://vlab.co.in" class="navbar-brand">
+                                  <img src="./assets/images/vlabs-color-small-moe.jpg" alt="vlabs logo" class="vlabs-logo">
+                              </a>
+                          </h5>
+                          <button type="button" class="btn-close align-self-center" data-bs-dismiss="modal" aria-label="Close"></button>
+                      </div>
+                      <div class="modal-body nav-menu">
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="index.html" class="p-2 ">
+                                      Aim
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="theory.html" class="p-2  current-item ">
+                                      Theory
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="pretest.html" class="p-2 ">
+                                      Pretest
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="procedure.html" class="p-2 ">
+                                      Procedure
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="simulation.html" class="p-2 ">
+                                      Simulation
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="posttest.html" class="p-2 ">
+                                      Posttest
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="references.html" class="p-2 ">
+                                      References
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="feedback.html" class="p-2 ">
+                                      Feedback
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+          <div class="nav flex-column sidebar nav-menu flex-shrink-0 px-lg-4 align-items-center align-items-lg-start hidden d-none d-lg-flex" id="menu">
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="index.html" class="p-2 ">
+                        Aim
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="theory.html" class="p-2  current-item ">
+                        Theory
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="pretest.html" class="p-2 ">
+                        Pretest
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="procedure.html" class="p-2 ">
+                        Procedure
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="simulation.html" class="p-2 ">
+                        Simulation
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="posttest.html" class="p-2 ">
+                        Posttest
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="references.html" class="p-2 ">
+                        References
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="feedback.html" class="p-2 ">
+                        Feedback
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+          </div>          <div class="vlabs-page-content px-5 pb-4 flex-grow-1 markdown-body">
+            <div class="text-center fix-spacing">
+              <h2 id="experiment-name">Experiment name</h2>
+          
+            </div>
+              <h1 id="three-phase-capacitor-switching-transients">Three-Phase Capacitor Switching Transients</h1>
+          <p>Three-phase capacitor switching transients are high-frequency, high-magnitude oscillations of voltage and current that occur when a capacitor bank is energized, often producing inrush currents, overvoltages, and power-quality disturbances. These transients arise because capacitor voltage cannot change instantaneously, causing the system to momentarily behave like a short circuit at the instant of switching.</p>
+          <h2 id="1-why-reactive-power-is-compensated">1. Why reactive power is compensated</h2>
+          <p>Inductive loads such as motors and transformers draw reactive power in addition to active power. Supplying it from a distant source increases line current. A shunt capacitor bank supplies it locally, which reduces current and losses and supports the bus voltage [1], [2].</p>
+          <p>In this system the line loss in the 0.1 Ω source resistance (3I²R) falls from about 610 W to 415 W at normal load, a reduction of about 32 % (calculated).
+                                                                        <img src="images/three-phase-supply.svg" alt="Three-phase source"></p>
+          <h2 id="2-three-phase-power">2. Three-phase power</h2>
+          <p>For a balanced system with RMS quantities:</p>
+          <p align="center">P = √3 · V<sub>LL</sub> · I<sub>L</sub> · cos φ</p>          <p align="center">Q = √3 · V<sub>LL</sub> · I<sub>L</sub> · sin φ</p>
+          
+          <p align="center">S = √(P<sup>2</sup> + Q<sup>2</sup>)</p>                     <p align="center">PF = P / S</p>
+                                                                <p align="center">I<sub>L</sub> = S / (√3 · V<sub>LL</sub>)</p>
+          
+          <p>Inductive Q is taken as positive (lagging) and capacitive Q as negative (leading).</p>
+          <h2 id="3-compensation">3. Compensation</h2>
+          <p>With a bank of rating Q<sub>C</sub>:</p>
+          <p align="center">Q<sub>net</sub> = Q<sub>L</sub> − Q<sub>C</sub></p>       <p align="center">S = √(P<sup>2</sup> + Q<sub>net</sub><sup>2</sup>)</p>
+          
+          <p>P does not change. The source current falls only if |Q<sub>net</sub>| is smaller than the original Q<sub>L</sub>.</p>
+          <p>  <img src="images/power-triangles.svg" alt="Power triangle">            <img src="images/phasor-diagram.svg" alt="Phasor diagram"></p>
+          <p>The bank also raises the bus voltage slightly. An estimate is ΔV/V ≈ Q<sub>C</sub>/S<sub>sc</sub>, where S<sub>sc</sub> ≈ V<sub>LL</sub>²/X<sub>s</sub> ≈ 1019 kVA is the short-circuit power from the source reactance. For 25 kVAR this is about 2.5 %.</p>
+          <h2 id="4-capacitor-sizing-and-connections">4. Capacitor sizing and connections</h2>
+          <p>With ω = 2πf:</p>
+          <table>
+          <thead>
+          <tr>
+          <th>Quantity</th>
+          <th>Star</th>
+          <th>Delta</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <td>Voltage across each branch</td>
+          <td>V<sub>LL</sub>/√3 = 230.9 V</td>
+          <td>V<sub>LL</sub> = 400 V</td>
+          </tr>
+          <tr>
+          <td>Capacitance per branch</td>
+          <td>Q<sub>C</sub>/(ωV<sub>LL</sub>²) = 497.4 µF</td>
+          <td>Q<sub>C</sub>/(3ωV<sub>LL</sub>²) = 165.8 µF</td>
+          </tr>
+          <tr>
+          <td>Branch current</td>
+          <td>36.1 A</td>
+          <td>20.8 A</td>
+          </tr>
+          <tr>
+          <td>Line current</td>
+          <td>36.1 A</td>
+          <td>36.1 A</td>
+          </tr>
+          </tbody></table>
+          <p><img src="images/bank-comparison-2x2.svg" alt="Bank connections">    <img src="images/star-grounded.svg" alt="Star-grounded bank">
+          <img src="images/star-neutral.svg" alt="Star-neutral bank">           <img src="images/star-floating.svg" alt="Star-floating bank">
+                                   <img src="images/delta-connected.svg" alt="Delta-connected bank"></p>
+          <p>In an ideal balanced system with all poles closing together, the phase voltages sum to zero, so C1, C2 and C3 behave the same and C4 gives the same line quantities. Differences appear with unbalance, pole-by-pole closing, a faulty unit or unequal residual charge.</p>
+          <p>To observe these differences in the simulator, set a small pole-closing difference (for example 2 ms). With 0 ms and balanced phases, neutral current and star-point shift stay zero.</p>
+          <ul>
+          <li><strong>C1 / C2:</strong> zero-sequence current has a path through earth or the neutral wire.</li>
+          <li><strong>C3:</strong> there is no zero-sequence path; the star point voltage can shift.</li>
+          <li><strong>C4:</strong> branches see only line-to-line voltage, so no zero-sequence voltage appears across them. Each unit must be rated for the full line voltage.</li>
+          </ul>
+          <h2 id="5-effect-of-load-variation-fixed-25-kvar-bank-calculated">5. Effect of load variation (fixed 25 kVAR bank, calculated)</h2>
+          <table>
+          <thead>
+          <tr>
+          <th>Load</th>
+          <th>Q<sub>net</sub></th>
+          <th>PF without → with bank</th>
+          <th>Source current without → with bank</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <td>10 kW / 7.5 kVAR</td>
+          <td>−17.5 kVAR</td>
+          <td>0.80 lag → 0.50 lead</td>
+          <td>18.0 A → 29.1 A</td>
+          </tr>
+          <tr>
+          <td>25 kW / 18.75 kVAR</td>
+          <td>−6.25 kVAR</td>
+          <td>0.80 lag → 0.97 lead</td>
+          <td>45.1 A → 37.2 A</td>
+          </tr>
+          <tr>
+          <td>40 kW / 30 kVAR</td>
+          <td>+5 kVAR</td>
+          <td>0.80 lag → 0.99 lag</td>
+          <td>72.2 A → 58.2 A</td>
+          </tr>
+          </tbody></table>
+          <p>At light load the fixed bank makes the current <strong>higher</strong> than without it. Banks switched in steps by a power factor controller avoid this [2], [5].</p>
+          <p><img src="images/load-step-concept.svg" alt="Load-step response"></p>
+          <h2 id="6-effect-of-capacitor-bank-rating-25-kw--1875-kvar-load-calculated">6. Effect of capacitor-bank rating (25 kW / 18.75 kVAR load, calculated)</h2>
+          <table>
+          <thead>
+          <tr>
+          <th>Bank (kVAR)</th>
+          <th>Star (µF per branch)</th>
+          <th>Delta (µF per branch)</th>
+          <th>Power factor</th>
+          <th>Source current (A)</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <td>5</td>
+          <td>99.5</td>
+          <td>33.2</td>
+          <td>0.876 lag</td>
+          <td>41.2</td>
+          </tr>
+          <tr>
+          <td>10</td>
+          <td>198.9</td>
+          <td>66.3</td>
+          <td>0.944 lag</td>
+          <td>38.2</td>
+          </tr>
+          <tr>
+          <td>15</td>
+          <td>298.4</td>
+          <td>99.5</td>
+          <td>0.989 lag</td>
+          <td>36.5</td>
+          </tr>
+          <tr>
+          <td>20</td>
+          <td>397.9</td>
+          <td>132.6</td>
+          <td>0.999 lead</td>
+          <td>36.1</td>
+          </tr>
+          <tr>
+          <td>25</td>
+          <td>497.4</td>
+          <td>165.8</td>
+          <td>0.970 lead</td>
+          <td>37.2</td>
+          </tr>
+          <tr>
+          <td>30</td>
+          <td>596.8</td>
+          <td>198.9</td>
+          <td>0.912 lead</td>
+          <td>39.6</td>
+          </tr>
+          <tr>
+          <td>35</td>
+          <td>696.3</td>
+          <td>232.1</td>
+          <td>0.838 lead</td>
+          <td>43.0</td>
+          </tr>
+          <tr>
+          <td>40</td>
+          <td>795.8</td>
+          <td>265.3</td>
+          <td>0.762 lead</td>
+          <td>47.4</td>
+          </tr>
+          </tbody></table>
+          <p>Below 18.75 kVAR the load is under-compensated, and above it the load is over-compensated. Of these ratings, 20 kVAR gives the power factor closest to unity. A larger bank is not always better.</p>
+          <h2 id="7-switching-transient">7. Switching transient</h2>
+          <p>An uncharged capacitor behaves almost like a short circuit at the instant of closing. Source inductance and bank capacitance then form a damped oscillating circuit [3], [4]. Ignoring the load:</p>
+          <p align="center">f<sub>0</sub> ≈ 1 / (2π · √(L<sub>s</sub> · C<sub>Y</sub>)) ≈ 319 Hz</p>
+          
+          <p align="center">α = R<sub>s</sub> / (2 · L<sub>s</sub>) = 100 s<sup>−1</sup></p>
+          
+          <p>Here C<sub>Y</sub> is the star-equivalent capacitance per phase (C<sub>Y</sub> = 3C<sub>Δ</sub>).</p>
+          <p> <img src="images/basic-capacitor.svg" alt="Basic capacitor circuit">                <img src="images/equivalent-rlc-transient.svg" alt="Equivalent RLC circuit"></p>
+          <p><img src="images/switching-transient-concept.svg" alt="Calculated switching transient"></p>
+          <h3 id="comparison-with-published-values">Comparison with published values</h3>
+          <table>
+          <thead>
+          <tr>
+          <th>Quantity</th>
+          <th>This model (calculated)</th>
+          <th>Published for utility capacitor switching</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <td>Oscillation frequency</td>
+          <td>about 319 Hz</td>
+          <td>mainly 300–900 Hz [3]</td>
+          </tr>
+          <tr>
+          <td>Peak voltage</td>
+          <td>about 1.8 per unit</td>
+          <td>1.0–2.0 per unit, typically 1.3–1.4 [3]</td>
+          </tr>
+          </tbody></table>
+          <p>The published values come from utility distribution systems, not a 400 V bench, so use them only as a guide. The model here has no load and closes at the voltage peak, which is a severe case. Resistance, load and closing angle change the result [3], [11]. <strong>Report only values read from the simulator.</strong></p>
+          <h2 id="8-harmonic-resonance">8. Harmonic resonance</h2>
+          <p>The bank and the source inductance have a natural resonance. Its harmonic order is approximately [5], [6]:</p>
+          <p align="center">h<sub>0</sub> ≈ √(S<sub>sc</sub> / Q<sub>C</sub>) = √(1019 / 25) ≈ 6.4</p>
+          
+          <p>This corresponds to about 319 Hz, between the 5th and 7th harmonics. The experiment assumes a sinusoidal supply. In a real installation with harmonic-producing loads, check for resonance; series (detuning) reactors are a common remedy [5].</p>
+          <h2 id="9-practical-effects-and-mitigation">9. Practical effects and mitigation</h2>
+          <ul>
+          <li>Capacitor switching on a utility system can be magnified at low-voltage capacitors on the customer side. The bank size, short-circuit capacity, transformer size and load all affect this [7].</li>
+          <li>The transients can cause nuisance tripping of adjustable-speed drives [8].</li>
+          <li>Distribution capacitor banks raise both switching-transient and harmonic concerns [9].</li>
+          <li>Transients can be reduced by pre-insertion resistors [3] or by synchronous (phase-controlled) closing. Field tests on 10 kV banks found lower inrush current and overvoltage with phase-controlled breakers [10].</li>
+          <li>In real installations, capacitors need a discharge device. IEC 60831 units must discharge to 75 V or less within 3 minutes [5], [13].</li>
+          <li>General guidance on applying shunt capacitors at higher voltages is given in IEEE 1036 [12].</li>
+          </ul>
+          <h2 id="10-assumptions-and-limits">10. Assumptions and limits</h2>
+          <p>Balanced sinusoidal supply and ideal capacitors are assumed. Source-impedance voltage drop and voltage rise are ignored in the reference values, so simulator readings may differ slightly.</p>
+          
+          </div>
+          <div class="bug-report-mobile">
+              <bug-report id="bug-report" title="[BUG REPORT] EXPERIMENT NAME" page-type="text" context-info="{&quot;organisation&quot;:&quot;Virtual Labs&quot;,&quot;developer_institute&quot;:&quot;DLBG&quot;,&quot;expname&quot;:&quot;EXPERIMENT NAME&quot;,&quot;labname&quot;:&quot;Virtual Lab&quot;,&quot;phase&quot;:&quot;Testing&quot;}" checkbox-json="{&quot;text&quot;:[&quot;Insufficient Content&quot;],&quot;video&quot;:[&quot;Insufficient Content&quot;],&quot;assesment&quot;:[&quot;Incorrect Options&quot;,&quot;Incorrect Answer&quot;,&quot;Incorrect Question&quot;],&quot;assessment&quot;:[&quot;Incorrect Options&quot;,&quot;Incorrect Answer&quot;,&quot;Incorrect Question&quot;],&quot;simulation&quot;:[&quot;Simulation Not Working&quot;,&quot;Incorrect Results/Observations&quot;,&quot;Insufficient/Incorrect Instructions&quot;],&quot;DEFAULT&quot;:[&quot;Page Not Loading&quot;,&quot;Content Not Visible&quot;,&quot;Incorrect Content&quot;]}" position="override" button_style="
+                          position: fixed; 
+                          bottom: 20px;
+                          right: 20px;
+                          z-index: 1;
+                          font-size: 0;
+                          padding: 25px;
+                          border-radius: 50%;
+                          border: none;
+                          background-color: #0fc0ff;
+                          background-image: url(data:image/png;base64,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);
+                          background-repeat: no-repeat;
+                          background-position: center;
+                          background-size: 30px;
+                          filter: invert(1);">
+              </bug-report>
+          </div>        </div>
+      </div>
+      <footer class="text-light pt-2 vlabs-footer d-flex flex-column">
+        <div class="row px-5 mx-0">
+          <div class="col d-flex flex-column">
+            <span class="font-weight-bold vlabs-footer-sect-name pb-2 mb-3">Community Links</span>
+            <a href="https://www.sakshat.ac.in/" class="text-light">Sakshat Portal</a>
+            <a href="http://outreach.vlabs.ac.in/" class="text-light">Outreach Portal</a>
+            <a href="https://vlab.co.in/faq" class="text-light">FAQ: Virtual Labs</a>
+          </div>
+          <div class="col d-flex flex-column">
+            <span class="font-weight-bold vlabs-footer-sect-name pb-2 mb-3">Contact Us</span>
+            <span> Phone: General Information: 011-26582050 </span>
+            <span> Email: support@vlabs.ac.in </span>
+          </div>
+          <div class="col d-flex flex-column">
+            <span class="font-weight-bold vlabs-footer-sect-name pb-2 mb-3">Follow Us</span>
+            <div class="social-links">
+      	<a class="p-2 mt-1 mr-2 d-inline-flex justify-content-center align-items-center" style="background: #55acee;" href="https://twitter.com/TheVirtualLabs">
+      	  <i class="fab fa-twitter"></i>
+      	</a>
+      	<a class="p-2 mt-1 mr-2 d-inline-flex justify-content-center align-items-center" style="background: #3b5998;" href="https://www.facebook.com/Virtual-Labs-IIT-Delhi-301510159983871/">
+      	  <i class="fab fa-facebook"></i>
+      	</a>
+      	<a class="p-2 mt-1 mr-2 d-inline-flex justify-content-center align-items-center" style="background: #e52d27;" href="https://www.youtube.com/watch?v=asxRaOgk6a0">
+      	  <i class="fab fa-youtube"></i>
+      	</a>
+      	<a class="p-2 mt-1 mr-2 d-inline-flex justify-content-center align-items-center" style="background: #2867B2;" href="https://in.linkedin.com/in/virtual-labs-008ba9136">
+      	  <i class="fab fa-linkedin"></i>
+      	</a>
+            </div>
+          </div>
+        </div>
+        <div class="m-0 py-2 text-center" style="font-family: &quot;Open Sans&quot;, sans-serif; background: #212121;">
+          <a class="text-primary font-weight-bold" href="https://www.gnu.org/licenses/agpl-3.0.en.html"> AGPL 3.0 </a>
+          &nbsp;&amp;&nbsp;
+          <a class="text-primary font-weight-bold" href="https://creativecommons.org/licenses/by-nc-sa/4.0/"> Creative Commons (CC BY-NC-SA 4.0) </a>
+        </div>
+      </footer>
+    <script src="./assets/js/toggleSidebar.js"></script>
+    <script src="./assets/js/event-handler.js"></script>
+
+
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register("sw.js");
+        });
+      }
+    </script>
+  
+
+<script type="module" src="https://cdn.vlabs.ac.in/bug-report/vlabs-bug-report.js"></script><script type="module" src="/exp-capacitor-switching-transients-dei/plugins/svc-rating/index.js"></script><script type="module" src="/exp-capacitor-switching-transients-dei/plugins/svc-rating/config.js"></script><script type="module" src="https://apis.google.com/js/api.js"></script></body></html>
